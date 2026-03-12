@@ -1,0 +1,7 @@
+hi i am kaushal
+Ubuntu Commands
+
+ls - list files
+pwd - show current directory
+cd - change directory
+mkdir - create folder
